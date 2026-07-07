@@ -1,6 +1,6 @@
 class ApiConfig {
-  static const String baseUrl = 'http://10.82.204.207/smart-waste-api/api/v1';
-  
+  static const String baseUrl = 'https://smart-waste-collector.up.railway.app/api/v1';
+
   // Auth
   static const String login = '$baseUrl/auth/login';
   static const String register = '$baseUrl/auth/register';
