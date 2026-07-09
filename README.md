@@ -122,5 +122,5 @@ smart-waste-mobile/
 https://smart-waste-collector.up.railway.app/api/v1
 
 ## 👨‍💻 Author
-**Divin** — Internship Project 2026
+**Divin** — Project 2026
 - GitHub: [@bonheurdivin](https://github.com/bonheurdivin)
